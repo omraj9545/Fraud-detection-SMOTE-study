@@ -20,6 +20,7 @@ Fraud-detection-SMOTE-study/
 ├── credit-card-fraud-detectionf.ipynb   # Full EDA, SMOTE comparison, baselines & plots (Kaggle Python 3.13)
 ├── requirements.txt                     # Python package dependencies
 ├── .gitignore                           # Ignores venvs, checkpoints, CSVs, and credentials
+├── LICENSE                              # MIT License
 └── README.md
 ```
 
@@ -147,3 +148,7 @@ Fraud-detection-SMOTE-study/
 - **EDA vs. modelling split:** EDA uses an 80/20 split, while modelling re-splits 60/20/20, meaning EDA plots include rows later used for validation (not test).
 - **Notebook reproducibility:** `LinearSVC()` does not set `random_state`; the "Top two features together" scatter cell (`In [19]`) plots `ks.index[2:4]` (`V12` and `V11`) rather than the top two KS features (`V14` and `V10`).
 - **Original environment:** Saved notebook outputs were generated on Kaggle with Python `3.13.18` (no GPU). Exact library versions from the Kaggle container are not pinned; `requirements.txt` uses compatible lower/major bounds.
+
+## License
+
+This repository's code and notebook are released under the [MIT License](LICENSE). The underlying Credit Card Fraud Detection dataset (`mlg-ulb/creditcardfraud`) is not included in this repository and remains subject to its own license terms on Kaggle.
